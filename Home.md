@@ -14,6 +14,7 @@ Type 'quick' to filter by projects with 'quick'in name. Some projects will be li
     Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): 1:
 
 Maven will be ask for 'groupId', 'artifactId', 'version'and 'package'. 
+
     Define value for property 'groupId': br.com.learning   // type your groupId
     Define value for property 'artifactId': maven-quickstart-project  // type your project name
     Define value for property 'version' 1.0-SNAPSHOT: :    // Enter
